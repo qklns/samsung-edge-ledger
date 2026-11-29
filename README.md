@@ -4,6 +4,19 @@ A Samsung Galaxy S22 Ultra Edge-Panel style **Income & Expenditure Account Book*
 
 ---
 
+## Download APK (Direct Phone Install — No PC Needed)
+
+Users can download and install the APK directly on their phone:
+
+- **[Download EdgePanelLedger.apk (Latest Release)](https://github.com/qklns/edgePanelLedger/releases/latest/download/EdgePanelLedger.apk)**
+
+1. Open the link above on your **Samsung Galaxy S22 Ultra** (or any Android phone).
+2. Tap the downloaded **`EdgePanelLedger.apk`** file in your browser downloads or **My Files**.
+3. If Android asks, allow **Install unknown apps** for your browser / My Files, then tap **Install**.
+4. Open **Account Panel**, then enable it in **Settings → Display → Edge panels → Panels** (or tap **`Edge OFF`** inside the app for the floating edge handle).
+
+---
+
 ## Features
 
 - **Calculator-Style Two-Column Edge Panel:**
