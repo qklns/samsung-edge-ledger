@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+node_modules/
+sample-export-check.xlsx
+*.apk
+*.aab
+*.jks
+*.keystore
+android-app/.gradle/
+android-app/local.properties
+android-app/build/
+android-app/app/build/
+android-app/.kotlin/

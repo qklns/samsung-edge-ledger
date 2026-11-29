@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingStart="16dp"
+    android:paddingTop="10dp"
+    android:paddingEnd="12dp"
+    android:paddingBottom="12dp">
+
+    <!-- Today Summary Stacked (Zero Truncation) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="8dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TODAY"
+            android:textColor="#9CA3AF"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Income" android:textColor="#9CA3AF" android:textSize="12sp" />
+            <TextView android:id="@+id/help_in" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="฿0" android:textColor="#34D399" android:textSize="13sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Expense" android:textColor="#9CA3AF" android:textSize="12sp" />
+            <TextView android:id="@+id/help_out" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="฿0" android:textColor="#FB7185" android:textSize="13sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Net" android:textColor="#E5E7EB" android:textSize="12sp" android:textStyle="bold" />
+            <TextView android:id="@+id/help_net" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="฿0" android:textColor="#93C5FD" android:textSize="14sp" android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#40FFFFFF" />
+
+    <!-- Empty Hint -->
+    <TextView
+        android:id="@+id/help_empty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="24dp"
+        android:paddingBottom="24dp"
+        android:text="Tap amount on the right keypad and press SAVE."
+        android:textColor="#9CA3AF"
+        android:textSize="13sp" />
+
+    <!-- Recent Entry Rows (Up to 6) -->
+    <LinearLayout
+        android:id="@+id/row_0"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+            <TextView android:id="@+id/row_0_copy" android:layout_width="28dp" android:layout_height="28dp" android:gravity="center" android:text="⧉" android:textColor="#E5E7EB" android:textSize="16sp" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/row_0_meta" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:gravity="end" android:maxLines="1" android:textColor="#D1D5DB" android:textSize="12sp" />
+                <TextView android:id="@+id/row_0_amt" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="end" android:maxLines="1" android:textSize="16sp" android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="1dp" android:background="#33FFFFFF" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/row_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+            <TextView android:id="@+id/row_1_copy" android:layout_width="28dp" android:layout_height="28dp" android:gravity="center" android:text="⧉" android:textColor="#E5E7EB" android:textSize="16sp" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/row_1_meta" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:gravity="end" android:maxLines="1" android:textColor="#D1D5DB" android:textSize="12sp" />
+                <TextView android:id="@+id/row_1_amt" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="end" android:maxLines="1" android:textSize="16sp" android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="1dp" android:background="#33FFFFFF" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/row_2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+            <TextView android:id="@+id/row_2_copy" android:layout_width="28dp" android:layout_height="28dp" android:gravity="center" android:text="⧉" android:textColor="#E5E7EB" android:textSize="16sp" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/row_2_meta" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:gravity="end" android:maxLines="1" android:textColor="#D1D5DB" android:textSize="12sp" />
+                <TextView android:id="@+id/row_2_amt" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="end" android:maxLines="1" android:textSize="16sp" android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="1dp" android:background="#33FFFFFF" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/row_3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+            <TextView android:id="@+id/row_3_copy" android:layout_width="28dp" android:layout_height="28dp" android:gravity="center" android:text="⧉" android:textColor="#E5E7EB" android:textSize="16sp" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/row_3_meta" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:gravity="end" android:maxLines="1" android:textColor="#D1D5DB" android:textSize="12sp" />
+                <TextView android:id="@+id/row_3_amt" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="end" android:maxLines="1" android:textSize="16sp" android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="1dp" android:background="#33FFFFFF" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/row_4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+            <TextView android:id="@+id/row_4_copy" android:layout_width="28dp" android:layout_height="28dp" android:gravity="center" android:text="⧉" android:textColor="#E5E7EB" android:textSize="16sp" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/row_4_meta" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:gravity="end" android:maxLines="1" android:textColor="#D1D5DB" android:textSize="12sp" />
+                <TextView android:id="@+id/row_4_amt" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="end" android:maxLines="1" android:textSize="16sp" android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="1dp" android:background="#33FFFFFF" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/row_5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+            <TextView android:id="@+id/row_5_copy" android:layout_width="28dp" android:layout_height="28dp" android:gravity="center" android:text="⧉" android:textColor="#E5E7EB" android:textSize="16sp" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/row_5_meta" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:gravity="end" android:maxLines="1" android:textColor="#D1D5DB" android:textSize="12sp" />
+                <TextView android:id="@+id/row_5_amt" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="end" android:maxLines="1" android:textSize="16sp" android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="1dp" android:background="#33FFFFFF" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Bottom Controls -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end|center_vertical"
+        android:orientation="horizontal"
+        android:paddingTop="8dp">
+
+        <TextView
+            android:id="@+id/help_btn_settings"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@drawable/edge_gear_bg"
+            android:gravity="center"
+            android:text="⚙"
+            android:textColor="#F3F4F6"
+            android:textSize="17sp" />
+    </LinearLayout>
+
+</LinearLayout>

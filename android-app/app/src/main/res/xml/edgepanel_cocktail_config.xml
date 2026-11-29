@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cocktail-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    cocktailWidth="550"
+    description="@string/edge_description"
+    label="@string/app_name"
+    launchOnClick="com.s22u.accountpanel.MainActivity"
+    previewImage="@mipmap/ic_launcher" />
