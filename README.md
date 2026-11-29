@@ -4,6 +4,14 @@ A Samsung Galaxy S22 Ultra Edge-Panel style **Income & Expenditure Account Book*
 
 ---
 
+## Screenshots
+
+| Samsung Edge Panel | Full App & Excel/Sheets Export |
+| :---: | :---: |
+| <img src="./docs/screenshots/samsung-edge-panel.png" width="260" alt="Samsung Edge Panel" /> | <img src="./docs/screenshots/samsung-account-panel.png" width="260" alt="Account Panel Full App" /> |
+
+---
+
 ## Download APK (Direct Phone Install — No PC Needed)
 
 Users can download and install the APK directly on their phone:
