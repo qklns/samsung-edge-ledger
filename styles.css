@@ -374,7 +374,7 @@ body.dark-keypad .type-toggle {
   color: var(--card-muted);
   font-size: 12px;
   font-weight: 700;
-  padding: 6px 4px;
+  padding: 6px 10px 6px 2px;
   border-radius: 11px;
   cursor: pointer;
 }
@@ -474,12 +474,12 @@ body.dark-keypad .preview-line {
 }
 
 .backspace-btn {
-  border: 1.5px solid var(--samsung-blue);
+  border: none;
   background: transparent;
   color: var(--samsung-blue);
-  font-size: 14px;
+  font-size: 19px;
   font-weight: 700;
-  padding: 4px 10px;
+  padding: 2px 2px 2px 10px;
   border-radius: 8px;
   cursor: pointer;
 }
@@ -518,6 +518,18 @@ body.dark-keypad .preview-line {
   color: var(--card-muted);
 }
 
+.key-btn[data-key="("],
+.key-btn[data-key=")"] {
+  font-size: 15px;
+  padding-bottom: 5px;
+  line-height: 1;
+}
+
+.key-btn[data-key="÷"] {
+  padding-bottom: 4px;
+  line-height: 1;
+}
+
 .keypad-submit-bar {
   display: grid;
   grid-template-columns: 1fr 2fr;
@@ -536,12 +548,15 @@ body.dark-keypad .preview-line {
 
 .eq-btn {
   font-size: 24px;
+  padding-left: 10px;
+  padding-bottom: 4px;
   border-right: 1px solid rgba(255, 255, 255, 0.28);
 }
 
 .save-btn {
   font-size: 14px;
   letter-spacing: 0.6px;
+  padding-right: 16px;
 }
 
 .eq-btn:active, .save-btn:active {

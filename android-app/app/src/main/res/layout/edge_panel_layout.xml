@@ -31,6 +31,7 @@
                 android:layout_weight="1"
                 android:background="@drawable/edge_pill_expense"
                 android:gravity="center"
+                android:paddingEnd="8dp"
                 android:text="- Out"
                 android:textColor="#FFFFFF"
                 android:textSize="12sp"
@@ -44,6 +45,7 @@
                 android:layout_weight="1"
                 android:background="@drawable/edge_pill_off"
                 android:gravity="center"
+                android:paddingEnd="8dp"
                 android:text="+ In"
                 android:textColor="#4B5563"
                 android:textSize="12sp"
@@ -214,12 +216,12 @@
     <!-- C and Backspace Row -->
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="38dp"
+        android:layout_height="40dp"
         android:gravity="center_vertical"
         android:orientation="horizontal"
         android:paddingStart="12dp"
-        android:paddingEnd="12dp"
-        android:paddingBottom="6dp">
+        android:paddingEnd="8dp"
+        android:paddingBottom="4dp">
 
         <TextView
             android:id="@+id/btn_clear"
@@ -239,13 +241,13 @@
 
         <TextView
             android:id="@+id/btn_back"
-            android:layout_width="38dp"
-            android:layout_height="25dp"
-            android:background="@drawable/edge_back_btn"
-            android:gravity="center"
+            android:layout_width="44dp"
+            android:layout_height="32dp"
+            android:gravity="end|center_vertical"
+            android:paddingEnd="2dp"
             android:text="⌫"
             android:textColor="#6082E4"
-            android:textSize="13sp"
+            android:textSize="20sp"
             android:textStyle="bold" />
     </LinearLayout>
 
@@ -328,9 +330,9 @@
         android:orientation="horizontal"
         android:paddingTop="1dp">
 
-        <TextView android:id="@+id/key_lparen" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginEnd="1dp" android:layout_weight="1" android:background="@drawable/edge_key_bg" android:gravity="center" android:text="(" android:textColor="#6082E4" android:textSize="17sp" />
-        <TextView android:id="@+id/key_rparen" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginEnd="1dp" android:layout_weight="1" android:background="@drawable/edge_key_bg" android:gravity="center" android:text=")" android:textColor="#6082E4" android:textSize="17sp" />
-        <TextView android:id="@+id/key_div" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/edge_key_bg" android:gravity="center" android:text="÷" android:textColor="#6082E4" android:textSize="20sp" />
+        <TextView android:id="@+id/key_lparen" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginEnd="1dp" android:layout_weight="1" android:background="@drawable/edge_key_bg" android:gravity="center" android:paddingBottom="5dp" android:text="(" android:textColor="#6082E4" android:textSize="14sp" />
+        <TextView android:id="@+id/key_rparen" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginEnd="1dp" android:layout_weight="1" android:background="@drawable/edge_key_bg" android:gravity="center" android:paddingBottom="5dp" android:text=")" android:textColor="#6082E4" android:textSize="14sp" />
+        <TextView android:id="@+id/key_div" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/edge_key_bg" android:gravity="center" android:paddingBottom="4dp" android:text="÷" android:textColor="#6082E4" android:textSize="20sp" />
     </LinearLayout>
 
     <!-- Bottom Submit Bar: = | SAVE -->
@@ -346,6 +348,8 @@
             android:layout_height="match_parent"
             android:layout_weight="1"
             android:gravity="center"
+            android:paddingStart="10dp"
+            android:paddingBottom="4dp"
             android:text="="
             android:textColor="#FFFFFF"
             android:textSize="22sp"
@@ -364,6 +368,7 @@
             android:layout_height="match_parent"
             android:layout_weight="2"
             android:gravity="center"
+            android:paddingEnd="16dp"
             android:text="SAVE"
             android:textColor="#FFFFFF"
             android:textSize="14sp"

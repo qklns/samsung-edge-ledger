@@ -88,6 +88,7 @@ class SamsungEdgeProvider : BroadcastReceiver() {
 
         val cocktailIds = intent.getIntArrayExtra("cocktailIds")
             ?: intent.getIntArrayExtra("com.samsung.android.cocktail.extra.COCKTAIL_IDS")
+            ?: intent.getIntExtra("cocktailId", -1).takeIf { it > 0 }?.let { intArrayOf(it) }
 
         if (cocktailIds != null && cocktailIds.isNotEmpty()) {
             updatePanels(context, cocktailIds)
